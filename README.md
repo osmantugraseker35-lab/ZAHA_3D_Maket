@@ -59,6 +59,8 @@ Her yanda boşluk 0,13 mm, ağızlar pahlı.
 
 ## Montaj sırası
 
+Yapıştırılacaklar: paletler, üst gövde, kule ve anten pimleri. Kule D pimle oturduğu için dönmez, yapıştırılmazsa düşebilir. Stand yapıştırılmaz, araç yuvalara yalnız oturur.
+
 1. İki paleti alt tekneye yandan takın. D pim arkada kalır.
 2. Üst gövdeyi alt teknenin pimlerine oturtun.
 3. Kuleyi takın; namlu öne bakar.
