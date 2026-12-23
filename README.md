@@ -2,6 +2,7 @@
 
 > **Uyarı:** Resmi olmayan bir hobi maketidir. FNSS, SSB, Türk Silahlı Kuvvetleri veya başka bir kurumla bağlantısı yoktur.
 > Ölçüler ve ayrıntılar kamuya açık sayfa ve fotoğraflardan çıkarılmıştır; teknik referans olarak kullanılmamalıdır.
+> Henüz basılıp denenmedi.
 
 FNSS **ZAHA** zırhlı amfibi hücum aracının, üstünde ÇAKA kulesiyle personel taşıyıcı tipinin basılabilir maketi.
 
@@ -28,10 +29,10 @@ Güverte yüksekliği, palet, teker, kule ve güverte yerleşimi fotoğraflardan
 
 | STL | Parça | Baskı yönü | Renk |
 |---|---|---|---|
-| `1_alt_govde` | alt tekne | alt yüzü tablada | koyu yeşil |
+| `1_alt_govde` | alt tekne | alt yüzü tablada | koyu yeşil, burun altı koyu |
 | `2_palet_sol` | sol palet takımı | dış yüzü tablada, pimler yukarı | palet ve lastik siyah, teker göbekleri koyu yeşil |
 | `3_palet_sag` | sağ palet takımı | aynı | aynı |
-| `4_ust_govde` | üst gövde | alt yüzü tablada | koyu yeşil, ayna ve yan ızgara siyah |
+| `4_ust_govde` | üst gövde | alt yüzü tablada | koyu yeşil; ayna, burun altı, far bandı ve panjur koyu |
 | `5_kule` | kule | tabanı tablada | koyu yeşil |
 | `6_anten` | anten | düz yüzü tablada, yatık | siyah |
 | `7_stand` | stand | alt yüzü tablada | antrasit, yazı beyaz |
@@ -39,7 +40,7 @@ Güverte yüksekliği, palet, teker, kule ve güverte yerleşimi fotoğraflardan
 ## Baskı
 
 0,4 mm uç, 0,12–0,16 mm katman, 3 duvar, %15 dolgu, destek yok. İnce ayrıntılar için dış duvarı yavaş (20–30 mm/s) basın.
-En ince ayrıntı 0,4 mm (stand üstündeki küçük OTS çizgisi); araç üstünde yaklaşık 0,45–0,55 mm'lik korkuluk, ızgara çubuğu ve sap vardır.
+En ince ayrıntı 0,4 mm (stand üstündeki küçük OTS çizgisi); araç üstünde yaklaşık 0,45–0,55 mm'lik panjur ve ızgara çubuğu ile sap vardır.
 Paletlerin dış yüzünde tekerlekler arasında en çok 7 mm'lik köprüler oluşur.
 `renksiz_STL` tek renk baskı içindir. Yazı ve arka stoplar 0,35 mm gömmedir, farlar yuva içindedir; hepsi elle boyanabilir. Renkli hali `renkli_OBJ` ve `renkli_GLB` içindedir.
 
@@ -51,7 +52,7 @@ Her yanda boşluk 0,13 mm, ağızlar pahlı.
 |---|---|---|---|
 | Sol ve sağ palet – alt tekne | arkada D, önde dikdörtgen | 4,5 mm | 2,9 mm |
 | Üst gövde – alt tekne | arkada D, önde dikdörtgen | 4,5 mm | 5 mm ve üstü |
-| Kule – üst gövde | D | 4,5 mm | 1,35 mm |
+| Kule – üst gövde | D | 4,5 mm | 2,4 mm |
 | Anten – üst gövde | kırık köşeli kare | 4 mm | 4,2 mm |
 
 ![montaj kesitleri](render_montaj.png)
@@ -68,10 +69,10 @@ Her yanda boşluk 0,13 mm, ağızlar pahlı.
 
 ## Dış ayrıntılar
 
-- Burun: öne çıkan far bandı ve far çerçeveleri, geri çekik panel ve takozları, öne katlanan dalga plakası, kolları, cıvataları ve çeki yuvaları. Yanlarda ön alt köşe eğimli kesik.
-- Yanlar: plaka ek yerleri, cıvata sıraları, bağlama halkaları, basamaklar, arka alt siyah ızgara, küçük beyaz ZAHA yazısı.
+- Burun: koyu renkli, öne çıkan far bandı ve far çerçeveleri, geri çekik panel ve takozları, öne katlanan dalga plakası, kolları, cıvataları ve çeki yuvaları. Yanlarda ön alt köşe eğimli kesik.
+- Yanlar: güverteden 2,6 mm yukarı taşan altı zırh paneli (aralarında dikey boşluk, arkalarında 0,9 mm yarık), cıvata sıraları, bağlama halkaları, basamaklar, arka altta girintili dikey panjur, küçük beyaz ZAHA yazısı.
 - Güverte: kapaklar, menteşe ve kulplar, sürücü ve komutan periskopları, fan kutuları, egzoz ve susturucu, sis havanları, kaldırma mapaları, halat, kenar cıvataları.
-- Kule: iki yana açılan kalkanlar (kenar çerçevesi ve cıvatalı), ortada silah ve optik düzeneği, nişancı kapağı.
+- Kule: kapalı, köşeli zırh kutusu; arkası taşkın, ön girintide silah ve optik, yanlarda ek yerleri, tutamaklar ve cıvatalar, tavanda kapak ve algılayıcı.
 - Arka: rampa çerçevesi ve menteşeleri, cıvatalar, stoplar, su jeti çıkışları.
 - Yürüyen aksam: pabuç çentikleri ve orta oluğu, cer dişlisi dişleri, jant cıvataları, salıncak kolları.
 
@@ -81,7 +82,7 @@ Her yanda boşluk 0,13 mm, ağızlar pahlı.
 ## Emin olunmayanlar
 
 Alt yüz sade bırakıldı. Güverte yerleşimi denizde çekilmiş tek bir üstten fotoğraftan alındı; araçtan araca değişebilir.
-Arka yüz net görülen bir fotoğraf olmadığı için rampa, menteşeler ve su jeti çıkışları yaklaşıktır. Renk teslim edilen aracın fotoğraflarına göre düz koyu yeşildir, ton tahmindir.
+Panel sayısı ve aralıkları ile kulenin arka yüzü fotoğraflardan tahmindir. Arka yüz net görülen bir fotoğraf olmadığı için rampa, menteşeler ve su jeti çıkışları yaklaşıktır. Renk teslim edilen aracın fotoğraflarına göre düz koyu yeşildir, ton tahmindir.
 Biçim yer yer tanıtım aracının fotoğraflarından alındı.
 Bilerek konmayanlar: firma logosu, kablolar, güvertedeki yük ve branda, 0,4 mm'den ince kalacak vida başları.
 
