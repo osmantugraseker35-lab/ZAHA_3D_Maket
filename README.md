@@ -52,7 +52,7 @@ Deck height, track, wheel, turret and deck layout were scaled from photos.
 
 ## Printing
 
-0.4 mm nozzle, 0.12–0.16 mm layers, 3 walls, 15% infill, no supports. For fine details print the outer wall slowly (20–30 mm/s).
+0.4 mm nozzle, 0.12–0.16 mm layers, 3 walls, 15% infill, supports on only for `2_palet_sol`, `3_palet_sag`, off for all other parts ([BASKI.md](BASKI.md)). For fine details print the outer wall slowly (20–30 mm/s).
 Most details are 0.4 mm and up (louvres, grille bars and handles about 0.45–0.55 mm). Some edges and tips are thinner and may not print in places.
 On the outer face of the tracks there are bridges of at most 7 mm between the wheels.
 `renksiz_STL` is for single-colour printing. Lettering and rear lights are recessed 0.35 mm and the headlights sit in sockets; all can be painted by hand. The coloured version is in `renkli_OBJ` and `renkli_GLB`.
@@ -156,7 +156,7 @@ Güverte yüksekliği, palet, teker, kule ve güverte yerleşimi fotoğraflardan
 
 ## Baskı
 
-0,4 mm uç, 0,12–0,16 mm katman, 3 duvar, %15 dolgu, destek yok. İnce ayrıntılar için dış duvarı yavaş (20–30 mm/s) basın.
+0,4 mm uç, 0,12–0,16 mm katman, 3 duvar, %15 dolgu, destek yalnız `2_palet_sol`, `3_palet_sag` için açık, diğer parçalarda kapalı ([BASKI.md](BASKI.md)). İnce ayrıntılar için dış duvarı yavaş (20–30 mm/s) basın.
 Ayrıntıların çoğu 0,4 mm ve üstüdür (panjur, ızgara çubuğu ve saplar yaklaşık 0,45–0,55 mm). Bazı kenar ve uçlar daha incedir, yer yer basılmayabilir.
 Paletlerin dış yüzünde tekerlekler arasında en çok 7 mm'lik köprüler oluşur.
 `renksiz_STL` tek renk baskı içindir. Yazı ve arka stoplar 0,35 mm gömmedir, farlar yuva içindedir; hepsi elle boyanabilir. Renkli hali `renkli_OBJ` ve `renkli_GLB` içindedir.
