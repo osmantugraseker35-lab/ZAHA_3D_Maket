@@ -257,7 +257,7 @@ for s in (1, -1):
     oy(beyaz, c_xz(t, *ys), (0, -s, 0))
 
 # arka yuz: rampa kapagi, ic kapi, menteseler, kol, basamaklar, ceki halkalari
-kapi = rect(-15.5, 17.0, 15.5, 35.0).offset(-2.5, JT).offset(2.5, JoinType.Round, 2.0, 32)
+kapi = rect(-15.5, 17.4, 15.5, 35.0).offset(-2.5, JT).offset(2.5, JoinType.Round, 2.0, 32)   # rampa oluguyla arada 0.5 cidar kalsin
 govde -= c_yz(kapi - kapi.offset(-0.6, JT), -1, SC + 0.05)
 govde -= c_yz(rect(-6.0, 18.6, 6.0, 31.0) - rect(-5.4, 19.2, 5.4, 30.4), -1, SC + 0.05)
 
